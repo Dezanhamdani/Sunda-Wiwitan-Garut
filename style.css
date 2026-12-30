@@ -171,3 +171,10 @@ section:not(.hero)>h2:first-child{position:static}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{header,.lurik,.next,canvas,#bar{display:none!important}body{background:#fff;color:#000}h1,h2,h3{color:#000!important}}
+
+/* ulasan dan peta */
+[hidden]{display:none!important}form>.lebar{grid-column:1/-1}
+#nuhun{margin-top:24px;padding:28px;border:1px solid var(--gold);border-radius:var(--radius);background:var(--kaca);box-shadow:var(--bayang);text-align:center}#nuhun p{margin-inline:auto}
+.peta{border:1px solid var(--tepi);border-radius:var(--radius);padding:12px;background:repeating-radial-gradient(circle at 20% 30%,transparent 0 38px,#c9a23a12 38px 39px),#0b0a07}.peta svg{display:block;width:100%;height:auto}
+.peta .rute{fill:none;stroke:var(--gold);stroke-width:5;stroke-dasharray:4 14;stroke-linecap:round}.peta circle{fill:#000;stroke:var(--gold);stroke-width:4}.peta text{fill:var(--emas-muda);font:700 28px "Alegreya Sans",sans-serif;text-anchor:middle}.peta .nama{fill:#fff}
+.jejak{list-style:none;padding:0;display:grid;gap:16px}.jejak li{border:1px solid var(--tepi);border-radius:16px;padding:22px;background:var(--kaca);overflow-wrap:anywhere}.jejak img{display:block;max-width:100%;max-height:360px;border-radius:12px;margin-bottom:8px}
